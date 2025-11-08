@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    body {
+background-color: #f0f4f8;
+font-family: Arial, Helvetica, sans-serif;
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+margin: 0;
+}
+.wrapper {
+text-align: center;
+background: white;
+padding: 40px;
+border-radius: 15px;
+box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+h1 {
+color: #333;
+margin-bottom: 20px;
+}
+p {
+font-size: 48px;
+margin: 20px 0;
+font-weight: bold;
+color: #0077b6;
+}
+button {
+background-color: #0077b6;
+border: none;
+color: white;
+padding: 10px 20px;
+margin: 8px;
+font-size: 16px;
+border-radius: 8px;
+cursor: pointer;
+transition: 0.3s;
+}
+button:hover {
+background-color: #005f86;
+}
+#button-reset {
+background-color: #d62828;
+}
+#button-reset:hover {
+background-color: #a71d1d;
+}
+#button-stop {
+background-color: #f4a261;
+}
+#button-stop:hover {
+background-color: #e76f51;
+}
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <h1>Stopwatch</h1>
+        <p><span id="seconds">00</span>:<span id="milliseconds">00</span></p>
+        <button id="button-start">Start</button>
+        <button id="button-stop">Stop</button>
+        <button id="button-reset">Reset</button>
+    </div>
+    <script src="script.js">
+
+    </script>
+</body>
+</html>
